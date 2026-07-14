@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # QuickBite 🍔 - Modern Food Delivery App
+=======
+# Not_swiggy# QuickBite 🍔 - Modern Food Delivery App
+>>>>>>> f15af4cba13c221194b62e44df135756ebfbad54
 
 A full-stack, production-quality food delivery web application built with FastAPI, React, TypeScript, and Tailwind CSS.
 
